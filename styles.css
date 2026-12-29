@@ -1,0 +1,75 @@
+/* ===== Base ===== */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+  line-height: 1.7;
+  color: #ece7dd;
+  background-color: #17191c;
+}
+a { color: #e0a458; }
+img, video { max-width: 100%; }
+
+/* ===== Navbar: links displayed inline ===== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: #0f1113;
+  border-bottom: 3px solid #a63d2f;
+}
+.navbar { padding: 10px 20px; text-align: center; }
+.logo img { height: 44px; width: auto; vertical-align: middle; }
+.nav-list { list-style: none; margin: 0; padding: 0; }
+.navbar .nav-list { display: inline; }
+.nav-list li { display: inline; }
+.nav-list a {
+  display: inline-block;
+  padding: 6px 10px;
+  color: #ece7dd;
+  text-decoration: none;
+  text-transform: capitalize;
+}
+.nav-list a:hover,
+.nav-list a:focus { color: #e0a458; text-decoration: underline; }
+
+/* ===== Sections ===== */
+.section { max-width: 900px; margin: 0 auto; padding: 40px 20px; scroll-margin-top: 110px; }
+.section h2 { margin-top: 0; font-size: 32px; line-height: 1.25; color: #e0a458; }
+.section > img { display: block; max-height: 420px; margin: 20px auto; border-radius: 8px; }
+
+.hero { text-align: center; }
+.hero h1 { margin: 0 0 16px; font-size: 56px; font-weight: 900; line-height: 1.1; }
+.hero p { max-width: 640px; margin: 16px auto; font-size: 19px; }
+
+.clip { display: block; width: 100%; max-width: 560px; height: auto; margin: 20px auto; border-radius: 8px; }
+
+/* ===== Home page ===== */
+.characters img { width: 85px; height: 89px; margin: 4px; object-fit: cover; border-radius: 50%; border: 2px solid #a63d2f; }
+.btn {
+  display: inline-block;
+  margin: 4px;
+  padding: 8px 18px;
+  border-radius: 4px;
+  background-color: #a63d2f;
+  color: #ffffff;
+  text-decoration: none;
+}
+.btn:hover, .btn:focus { background-color: #c44c3c; }
+.awards dt { margin-top: 18px; font-weight: 700; color: #e0a458; }
+.quote { padding: 14px 18px; background-color: #22252a; border-radius: 6px; }
+.quote q { font-style: italic; }
+.reviews { padding-left: 20px; }
+.feedback-form input { margin: 6px 10px; padding: 8px 12px; border: 1px solid #5b6069; border-radius: 4px; font: inherit; }
+.feedback-form input[type="submit"] { background-color: #a63d2f; border-color: #a63d2f; color: #ffffff; cursor: pointer; }
+
+/* ===== Footer ===== */
+.site-footer { padding: 24px 20px; text-align: center; background-color: #0f1113; }
+
+/* ===== Small screens ===== */
+@media (max-width: 600px) {
+  .site-header { position: static; }
+  .hero h1 { font-size: 38px; }
+  .section h2 { font-size: 26px; }
+}
